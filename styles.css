@@ -1,0 +1,21 @@
+:root {
+  color-scheme: dark;
+  --bg: #000;
+  --panel: rgba(10, 10, 10, 0.85);
+  --border: rgba(36, 240, 255, 0.55);
+  --text: #fff;
+  --muted: rgba(255,255,255,0.75);
+  --accent: #24f0ff;
+}
+html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial; }
+.container { max-width: 920px; margin: 0 auto; padding: 28px 18px 56px; }
+.card { background: var(--panel); border: 1px solid var(--border); border-radius: 18px; padding: 18px; box-shadow: 0 0 24px rgba(36, 240, 255, 0.10); }
+.header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+.h1 { font-size: 20px; letter-spacing: 0.5px; margin: 0; }
+.small { font-size: 12px; color: var(--muted); margin: 0; }
+.kv { display: grid; grid-template-columns: 140px 1fr; gap: 8px 12px; margin: 12px 0 18px; font-size: 13px; }
+.kv b { color: var(--muted); font-weight: 600; }
+.code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; word-break: break-all; }
+.notice { margin-top: 12px; padding: 10px 12px; border-radius: 12px; border: 1px dashed rgba(255,255,255,0.25); color: var(--muted); font-size: 13px; }
+.error { border-color: rgba(255, 85, 85, 0.55); color: rgba(255, 210, 210, 0.95); }
+.footer { margin-top: 16px; font-size: 12px; color: var(--muted); }
